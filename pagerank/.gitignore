@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+spider.sqlite
+bs4.zip
+bs4/
+bs4_old/
